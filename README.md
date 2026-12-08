@@ -8,6 +8,8 @@
 
 A deterministic Python 3.13 (standard library only) program that sums up 3 December 2026 world news in one 1024x1024 image: 50 news items across 10 regions, with the date in the title bar. Two runs produce byte-identical output.
 
+![World news in one image, 3 December 2026](entry.png)
+
 ## Run it
 
 ```sh
